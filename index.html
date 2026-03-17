@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulaire d'inscription</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Créer un compte</h1>
+
+    <form action="#" method="POST">
+
+        <h3>Vos informations</h3>
+
+        <label>Prénom : *</label><br>
+        <input type="text" name="prenom" placeholder="Marie" required><br><br>
+
+        <label>Nom : *</label><br>
+        <input type="text" name="nom" placeholder="Dupont" required><br><br>
+
+        <label>Email : *</label><br>
+        <input type="email" name="email" placeholder="marie@exemple.fr" required><br><br>
+
+        <label>Mot de passe : *</label><br>
+        <input type="password" name="mdp" placeholder="••••••••" required><br><br>
+
+        <h3>Votre profil</h3>
+
+        <label>Date de naissance :</label><br>
+        <input type="date" name="ddn"><br><br>
+
+        <label>Pays :</label><br>
+        <select name="pays">
+            <option value="">— Sélectionner —</option>
+            <option value="maroc">Maroc</option>
+            <option value="france">France</option>
+            <option value="canada">Canada</option>
+            <option value="autre">Autre</option>
+        </select><br><br>
+
+        <label>Genre :</label><br>
+        <input type="radio" name="genre" value="homme"> Homme
+        <input type="radio" name="genre" value="femme"> Femme
+        <br><br>
+
+        <label>Centres d'intérêt :</label><br>
+        <input type="checkbox" name="interets" value="tech"> Technologie
+        <input type="checkbox" name="interets" value="dev"> Développement web
+        <br><br>
+
+        <label>Parlez-nous de vous :</label><br>
+        <textarea name="bio" rows="4" cols="30" placeholder="Quelques mots sur vous…"></textarea><br><br>
+
+        <input type="checkbox" name="cgu" required> J'accepte les conditions d'utilisation
+        <br><br>
+
+        <button type="submit">S'inscrire</button>
+
+        <p class="form-note">Déjà un compte ? <a href="#">Se connecter</a></p>
+
+    </form>
+
+</body>
+</html>
